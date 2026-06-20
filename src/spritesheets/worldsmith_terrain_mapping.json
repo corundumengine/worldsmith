@@ -1,0 +1,44 @@
+{
+  "tilesets": [
+    "spritesheets/worldsmith_terrain.json",
+    "game/data/sprite_sheets/objects/poi.json",
+    "game/data/sprite_sheets/objects/outside.json",
+    "game/data/sprite_sheets/objects/terrain.json",
+    "game/data/sprite_sheets/objects/water.json",
+    "game/data/sprite_sheets/objects/overworld.json"
+  ],
+  "terrain": {
+    "ocean_deep": {
+      "sheet": "water",
+      "local_ids": [206, 209, 212]
+    },
+    "ocean_shallow": {
+      "sheet": "water",
+      "local_ids": [206, 209, 212]
+    },
+    "beach": { "sheet": "worldsmith_terrain", "local_id": 2 },
+    "plains_low": { "sheet": "terrain", "local_ids": [41, 42] },
+    "plains_mid": { "sheet": "terrain", "local_ids": [48, 49] },
+    "plains_high": { "sheet": "terrain", "local_ids": [46, 47] },
+    "hills_low": { "sheet": "worldsmith_terrain", "local_id": 6 },
+    "hills_mid": { "sheet": "worldsmith_terrain", "local_id": 7 },
+    "hills_high": { "sheet": "worldsmith_terrain", "local_id": 8 },
+    "mountains_low": { "sheet": "worldsmith_terrain", "local_id": 9 },
+    "mountains_mid": { "sheet": "worldsmith_terrain", "local_id": 10 },
+    "mountains_high": { "sheet": "worldsmith_terrain", "local_id": 11 },
+    "forest": { "sheet": "outside", "local_ids": [905, 906, 957, 958] },
+    "desert": { "sheet": "outside", "local_ids": [352, 356, 358] },
+    "tundra": { "sheet": "worldsmith_terrain", "local_id": 14 },
+    "river": { "sheet": "water", "local_ids": [206, 209, 212] },
+    "road": { "sheet": "worldsmith_terrain", "local_id": 16 },
+    "burg_capital": { "sheet": "overworld", "local_id": 458 },
+    "burg_city": { "sheet": "overworld", "local_id": 420 },
+    "burg_town": { "sheet": "overworld", "local_id": 419 },
+    "burg_village": { "sheet": "overworld", "local_id": 447 },
+    "burg_fort": { "sheet": "overworld", "local_id": 456 },
+    "marker": { "sheet": "poi", "local_id": 5 },
+    "marker_volcano": { "sheet": "poi", "local_id": 6 },
+    "marker_mountain": { "sheet": "poi", "local_id": 7 },
+    "overlay": { "sheet": "worldsmith_terrain", "local_id": 17 }
+  }
+}

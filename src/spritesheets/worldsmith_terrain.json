@@ -1,0 +1,8 @@
+{
+  "columns": 8,
+  "id": "worldsmith_terrain",
+  "path": "spritesheets/worldsmith_terrain.png",
+  "rows": 4,
+  "tile_height": 16,
+  "tile_width": 16
+}

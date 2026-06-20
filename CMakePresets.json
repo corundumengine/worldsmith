@@ -1,0 +1,33 @@
+{
+  "version": 6,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 28,
+    "patch": 0
+  },
+
+  "configurePresets": [
+    {
+      "name": "debug",
+      "displayName": "Debug (GLFW + sokol)",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "CMAKE_POLICY_VERSION_MINIMUM": "3.5"
+      }
+    }
+  ],
+
+  "buildPresets": [
+    {
+      "name": "build",
+      "configurePreset": "debug"
+    },
+    {
+      "name": "format",
+      "configurePreset": "debug",
+      "targets": ["format"]
+    }
+  ]
+}
