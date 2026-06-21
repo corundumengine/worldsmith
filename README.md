@@ -3,6 +3,12 @@
 [![Language](https://img.shields.io/badge/language-C++-blue.svg)](https://isocpp.org/)
 [![Standard](https://img.shields.io/badge/c%2B%2B-23-blue.svg)](https://en.wikipedia.org/wiki/C%2B%2B23)
 
+<p align="center">
+  <a href="https://corundumengine.com">
+    <img src="misc/logo.png" width="400" alt="Cordundum Engine logo">
+  </a>
+</p>
+
 Map creation tool for the Corundum Engine. Import Azgaar fantasy maps, paint terrain, place settlements, and export tilemap chunks. **Pre-alpha — under active development, expect breakage.**
 
 ## Build
@@ -47,4 +53,3 @@ Export produces a directory of chunk files and a manifest:
 ## License
 
 Apache-2.0 — see [LICENSE](LICENSE) for details.
-
